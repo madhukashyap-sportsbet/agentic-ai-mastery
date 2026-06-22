@@ -970,3 +970,35 @@ Always available (free):
 ├── 📘 DeepLearning.AI — agent short courses (free audit)
 └── 📘 Anthropic docs — "Building effective agents"
 ```
+
+---
+
+## Day Job Integration Strategy
+
+> **Principle:** Every work task is a learning opportunity. Apply weekly learning immediately to real problems.
+
+### Quick Wins (This Week)
+1. Use Copilot Agent mode for all tasks — track time saved
+2. Identify team's #1 repetitive task — propose automating it
+3. Pitch "10% innovation time" to build AI-powered internal tools
+
+### Work Task ↔ Learning Phase Mapping
+| Phase | Seek These Work Tasks |
+|---|---|
+| 1 (Agents) | Automate repetitive dev tasks (PR descriptions, release notes, test gen) |
+| 2 (SK) | Propose internal AI tool (Slack bot, code review bot, doc generator) |
+| 3 (Kafka) | Event-driven features, consumer improvements, observability |
+| 4 (React) | Dashboard/monitoring tasks, infrastructure improvements |
+
+### Lunch & Learn Schedule
+- Week 3: "How AI Agents Actually Work"
+- Week 8: "Building Custom AI Agents with Semantic Kernel in C#"
+- Week 15: "Event-Driven AI: Kafka + Agents in Production"
+- Week 22: "Live Demo: Our AI Code Review Bot"
+
+### Career Milestone Actions
+- Week 6: Get Copilot cert → run first lunch & learn → propose AI Engineering Guild
+- Week 12: Get DVA-C02 → propose serverless refactoring
+- Week 20: Get CCDAK → improve team's Kafka error handling
+- Week 26: Get SA Pro → lead architecture review
+- Week 30: Get AI-102 → present capstone to engineering leadership
