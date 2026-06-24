@@ -16,7 +16,7 @@ Build production-grade autonomous engineering systems while earning 5 industry c
 | 2 | AWS Developer Associate (DVA-C02) | Week 12 | ⬜ Not Started |
 | 3 | Confluent CCDAK (Kafka) | Week 20 | ⬜ Not Started |
 | 4 | AWS Solutions Architect Professional (SAP-C02) | Week 26 | ⬜ Not Started |
-| 5 | Azure AI Engineer Associate (AI-102) | Week 30 | ⬜ Not Started |
+| 5 | AWS AI Practitioner (AIF-C01) | Week 30 | ⬜ Not Started |
 
 ### Phases
 
@@ -62,7 +62,7 @@ agentic-ai-mastery/
 | Layer | Technology |
 |-------|-----------|
 | Agent SDK | Microsoft Semantic Kernel (.NET 8) |
-| LLM Providers | AWS Bedrock (Claude) + Azure OpenAI (GPT) |
+| LLM Providers | AWS Bedrock (Claude, Titan) |
 | Event Bus | Apache Kafka (Confluent.Kafka NuGet) |
 | Frontend | React 19 + TypeScript + TailwindCSS |
 | Cloud | AWS (ECS, Lambda, MSK, CloudFront, X-Ray) |

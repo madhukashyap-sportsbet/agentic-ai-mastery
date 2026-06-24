@@ -164,9 +164,9 @@ A full-stack AI-powered engineering automation platform:
 - **AWS Solutions Architect Professional** (target: Week 26)
   - Validates advanced architecture skills
   - Covers the complex patterns in your capstone (multi-service, event-driven, security)
-- **Azure AI Engineer Associate (AI-102)** (target: Week 30)
-  - Cross-cloud AI skills (makes you more versatile)
-  - Covers RAG, responsible AI, cognitive services patterns
+- **AWS AI Practitioner (AIF-C01)** (target: Week 30)
+  - Validates AI/ML foundations on AWS — directly relevant to Bedrock agents
+  - Covers responsible AI, prompt engineering, model selection, AI services
 
 ---
 
@@ -182,8 +182,8 @@ Solidify expertise through teaching and community contribution.
 4. **Conference talks** — target .NET Conf, AWS re:Invent, or Kafka Summit
 
 ### Future Certifications (12+ months)
-- AWS Machine Learning Specialty
-- Microsoft Certified: Azure AI Solutions Architect (AI-700 when available)
+- AWS Machine Learning Specialty (MLS-C01)
+- Azure AI Engineer Associate (AI-102) — cross-cloud diversification
 - Kubernetes certifications (CKA/CKAD) if deploying agents at scale
 
 ---
@@ -208,7 +208,7 @@ Solidify expertise through teaching and community contribution.
 | AWS Developer Associate | Month 3 (Week 12) | Validates cloud development for agent deployment |
 | Confluent Kafka (CCDAK) | Month 5 (Week 20) | Validates event-driven architecture |
 | AWS SA Professional | Month 6.5 (Week 26) | Advanced architecture validation |
-| Azure AI Engineer (AI-102) | Month 7.5 (Week 30) | Cross-cloud AI expertise |
+| AWS AI Practitioner (AIF-C01) | Month 7.5 (Week 30) | AWS-native AI/ML foundations + Bedrock expertise |
 
 ---
 
@@ -727,12 +727,12 @@ By the end of this plan, you'll have shifted from:
 
 > 💡 **Combo strategy:** Maarek for theory depth + Neal Davis for hands-on labs & practice exams
 
-#### Azure AI-102 (AI Engineer Associate)
+#### AWS AI Practitioner (AIF-C01)
 
 | # | Course | Platform | Duration | Why |
 |---|--------|----------|----------|-----|
-| 3 | **Azure AI-102 prep** — search for Alan Rodrigues or Scott Duffy | 🟠 Udemy | Varies | Courses confirmed to exist (search "AI-102" on Udemy Business) |
-| 4 | **AI-102 official learning path** | 📘 Microsoft Learn | Free | Authoritative, complete, includes sandbox environments |
+| 3 | **AWS AI Practitioner (AIF-C01) prep** — Stéphane Maarek or Neal Davis | 🟠 Udemy | Varies | Search Udemy Business for "AWS AI Practitioner" — cert launched 2024, courses available |
+| 4 | **AWS AI Practitioner official learning path** | 📘 AWS Skill Builder | Free | Authoritative, complete, includes Bedrock labs and AI service walkthroughs |
 
 #### React + TypeScript (for Capstone Dashboard)
 
@@ -746,8 +746,8 @@ By the end of this plan, you'll have shifted from:
 ### 🗓️ Phase 4: Week-by-Week Schedule (5-8 hrs/week)
 
 > Start date: Week of **November 10, 2026**
-> Phase 4 is the **capstone integration** — assembling the "Autonomous Engineering Platform" with a React dashboard, pursuing AWS SA Professional and Azure AI-102 certs.
-> Runs three parallel tracks: **(A) React dashboard build**, **(B) AWS SA Pro cert**, **(C) Azure AI-102 prep (final weeks)**.
+> Phase 4 is the **capstone integration** — assembling the "Autonomous Engineering Platform" with a React dashboard, pursuing AWS SA Professional and AWS AI Practitioner certs.
+> Runs three parallel tracks: **(A) React dashboard build**, **(B) AWS SA Pro cert**, **(C) AWS AI Practitioner prep (final weeks)**.
 
 #### Week 21 — "React + TypeScript Foundations" (Nov 10–16)
 
@@ -839,33 +839,33 @@ By the end of this plan, you'll have shifted from:
 
 ---
 
-#### Week 27 — "Azure AI-102 Prep Begins" (Dec 22–28)
+#### Week 27 — "AWS AI Services Deep Dive" (Dec 22–28)
 
 | Day | Block | Activity | Hours |
 |-----|-------|----------|-------|
-| Mon | Learn | 📘 **Microsoft Learn: AI-102 learning path** — Start: Azure AI Services overview, Cognitive Services (Vision, Language, Speech), Azure OpenAI Service | 2.0 |
-| Tue | Learn | 🟠 **Azure AI-102 prep** (Udemy) — Alan Rodrigues or Scott Duffy: exam format, domain breakdown, key services to know | 1.5 |
-| Wed | Build | **Cross-cloud experiment**: Add an Azure AI Language endpoint to your platform — use it for sentiment analysis on PR review comments to measure "reviewer tone" and suggest improvements. | 1.5 |
-| Thu | Build | Implement **Azure OpenAI** as an alternative LLM provider in your platform (alongside Bedrock). Compare response quality and cost between Claude-on-Bedrock vs GPT-on-Azure for code review tasks. | 1.0 |
-| Sat | Cert | 📘 **AI-102 Learning Path** — Azure Document Intelligence, Azure AI Search, custom models | 1.5 |
+| Mon | Learn | 📘 **AWS Skill Builder: AWS AI Practitioner learning path** — Start: AI/ML fundamentals, AWS AI service landscape (Bedrock, SageMaker, Comprehend, Rekognition, Textract, Polly, Transcribe) | 2.0 |
+| Tue | Learn | 🟠 **AWS AI Practitioner prep** (Udemy) — Stéphane Maarek or Neal Davis: exam format, domain breakdown, responsible AI on AWS, prompt engineering best practices | 1.5 |
+| Wed | Build | **AWS AI services experiment**: Add **Amazon Comprehend** to your platform for sentiment analysis on PR review comments — measure "reviewer tone" and flag overly negative reviews. Compare with Bedrock-based sentiment analysis. | 1.5 |
+| Thu | Build | Add **Amazon Bedrock Knowledge Bases** as a managed RAG backend for your agent. Compare retrieval quality vs your custom vector store approach from Phase 3. Document trade-offs (cost, latency, accuracy). | 1.0 |
+| Sat | Cert | 📘 **AWS AI Practitioner** — Bedrock deep dive: model selection (Claude, Titan, Llama), guardrails configuration, fine-tuning, model evaluation | 1.5 |
 | | | **Week total** | **7.5** |
 
-**Week 27 artifact:** Azure AI integration (Language + OpenAI) + multi-cloud LLM provider comparison data
+**Week 27 artifact:** Amazon Comprehend integration + Bedrock Knowledge Bases as managed RAG backend
 
 ---
 
-#### Week 28 — "RAG on Azure & Responsible AI" (Dec 29–Jan 4)
+#### Week 28 — "Advanced Bedrock & Responsible AI" (Dec 29–Jan 4)
 
 | Day | Block | Activity | Hours |
 |-----|-------|----------|-------|
-| Mon | Learn | 📘 **AI-102 Learning Path** — RAG with Azure AI Search: vector search, hybrid search, semantic ranking, index management | 2.0 |
-| Tue | Learn | 📘 **AI-102 Learning Path** — Responsible AI: content safety, Azure AI Content Safety service, bias detection, transparency notes, model evaluation | 1.5 |
-| Wed | Build | Implement **Azure AI Search** as an alternative RAG backend: index your coding standards in Azure AI Search. Compare retrieval quality vs your existing vector store approach. Document trade-offs. | 1.5 |
-| Thu | Build | Add **Content Safety API** integration: use Azure AI Content Safety to double-check agent outputs for harmful content as a secondary guardrail layer (defense in depth with Bedrock Guardrails). | 1.0 |
-| Sat | Cert | 📘 **AI-102** — Practice questions on Microsoft Learn. Focus on: when to use which Azure AI service, pricing implications, SDK usage patterns. | 1.5 |
+| Mon | Learn | 📘 **AWS Skill Builder** — Bedrock Agents: action groups, knowledge bases, guardrails, agent orchestration. Compare AWS-native agents vs your Semantic Kernel agents. | 2.0 |
+| Tue | Learn | 📘 **AWS Skill Builder** — Responsible AI on AWS: bias detection, model explainability, content filtering, AI governance frameworks, SageMaker Clarify | 1.5 |
+| Wed | Build | Implement **Bedrock Agents** as an alternative orchestration layer: create a Bedrock Agent with action groups that mirror your Semantic Kernel agent's tools. Compare: control, cost, latency, flexibility. | 1.5 |
+| Thu | Build | Add **advanced Bedrock Guardrails**: contextual grounding checks (detect hallucinations), denied topics, word filters, PII entity types. Strengthen your existing guardrail layer with AWS-native controls. | 1.0 |
+| Sat | Cert | 📘 **AWS AI Practitioner** — SageMaker overview: training, hosting, feature store, model monitor. Focus on when to use SageMaker vs Bedrock for different AI workloads. | 1.5 |
 | | | **Week total** | **7.5** |
 
-**Week 28 artifact:** Azure AI Search RAG backend + Content Safety guardrail integration
+**Week 28 artifact:** Bedrock Agents comparison + advanced Bedrock Guardrails (contextual grounding, hallucination detection)
 
 ---
 
@@ -873,11 +873,11 @@ By the end of this plan, you'll have shifted from:
 
 | Day | Block | Activity | Hours |
 |-----|-------|----------|-------|
-| Mon | Learn | 🟠 **AI-102 prep** — Udemy: practice exams, focus on custom vision models, form recognizer, bot service scenarios | 2.0 |
-| Tue | Learn | 📘 **AI-102** — Final topics: Bot Framework, Azure AI Studio, model fine-tuning, deployment patterns | 1.5 |
+| Mon | Learn | 🟠 **AWS AI Practitioner prep** — Udemy: practice exams, focus on Bedrock model selection, SageMaker use cases, AI service decision matrix | 2.0 |
+| Tue | Learn | 📘 **AWS Skill Builder** — Final topics: Kendra enterprise search, Lex chatbots, Personalize recommendations, Forecast. Understand the full AWS AI service portfolio. | 1.5 |
 | Wed | Build | **Capstone documentation sprint**: Write comprehensive README, architecture decision records (ADRs), deployment guide, API documentation. Create system architecture diagram (draw.io or Mermaid). | 2.0 |
 | Thu | Build | **Portfolio preparation**: Create a polished GitHub repo with: professional README with screenshots, architecture diagram, demo video link, tech stack badges, deployment instructions, contribution guide. | 1.5 |
-| Sat | Cert | 📘 **AI-102 Practice Tests** — Full practice exam. Review weak areas. Target: 80%+ before real exam. | 1.5 |
+| Sat | Cert | 📘 **AWS AI Practitioner Practice Tests** — Full practice exam. Review weak areas. Target: 80%+ before real exam. | 1.5 |
 | | | **Week total** | **8.5** |
 
 **Week 29 artifact:** Complete documentation suite + portfolio-ready GitHub repository
@@ -888,14 +888,14 @@ By the end of this plan, you'll have shifted from:
 
 | Day | Block | Activity | Hours |
 |-----|-------|----------|-------|
-| Mon | Learn | 📘 **AI-102** — Final review: re-read notes on weak areas, review Azure AI service decision matrix | 1.5 |
-| Tue | Learn | 📘 **AI-102 Practice Tests** — Final practice exam + review. Confirm confidence level. | 1.5 |
+| Mon | Learn | 📘 **AWS AI Practitioner** — Final review: re-read notes on weak areas, review AWS AI service decision matrix (when Bedrock vs SageMaker vs purpose-built AI services) | 1.5 |
+| Tue | Learn | 📘 **AWS AI Practitioner Practice Tests** — Final practice exam + review. Confirm confidence level. | 1.5 |
 | Wed | Build | **Launch day**: Write a detailed blog post / LinkedIn article: "How I Built an Autonomous Engineering Platform" — architecture, decisions, lessons learned, metrics. Publish to dev.to / Medium / personal blog. | 2.0 |
 | Thu | Build | **Record final demo video** (10-15 min): Walk through the full platform end-to-end. Show: PR → AI review → merge → deployment → incident → auto-response → dashboard. Upload to YouTube. | 1.5 |
-| Sat | Cert | **🎯 Take Azure AI-102 (AI Engineer Associate) exam.** | 2.0 |
+| Sat | Cert | **🎯 Take AWS AI Practitioner (AIF-C01) exam.** | 2.0 |
 | | | **Week total** | **8.5** |
 
-**Week 30 artifact:** Published blog post + demo video + **Azure AI-102 Certified! ✅**
+**Week 30 artifact:** Published blog post + demo video + **AWS AI Practitioner Certified! ✅**
 
 ---
 
@@ -910,11 +910,11 @@ By the end of this plan, you'll have shifted from:
 - [ ] Production deployment on AWS (ECS + CloudFront + MSK) (Week 26)
 - [ ] Security hardening + CI/CD pipeline (Week 26)
 - [ ] AWS Solutions Architect Professional Certification ✅ (Week 26)
-- [ ] Azure AI integration (Language + OpenAI + AI Search) (Weeks 27-28)
-- [ ] Content Safety guardrail (defense in depth) (Week 28)
+- [ ] AWS AI services integration (Comprehend + Bedrock Knowledge Bases) (Week 27)
+- [ ] Bedrock Agents comparison + advanced Bedrock Guardrails (Week 28)
 - [ ] Complete documentation + portfolio repo (Week 29)
 - [ ] Published blog post + demo video (Week 30)
-- [ ] Azure AI-102 (AI Engineer Associate) Certification ✅ (Week 30)
+- [ ] AWS AI Practitioner (AIF-C01) Certification ✅ (Week 30)
 
 ---
 
@@ -926,7 +926,7 @@ CERTIFICATIONS EARNED:
 ✅ AWS Developer Associate — DVA-C02 (Week 12)
 ✅ Confluent CCDAK — Kafka Developer (Week 20)
 ✅ AWS Solutions Architect Professional — SAP-C02 (Week 26)
-✅ Azure AI Engineer Associate — AI-102 (Week 30)
+✅ AWS AI Practitioner — AIF-C01 (Week 30)
 
 CAPSTONE PROJECT DELIVERED:
 🚀 "Autonomous Engineering Platform"
@@ -934,7 +934,7 @@ CAPSTONE PROJECT DELIVERED:
    ├── Event-driven architecture (Kafka)
    ├── React + TypeScript monitoring dashboard
    ├── AWS production deployment (ECS, MSK, CloudFront)
-   ├── Multi-cloud AI (Bedrock + Azure OpenAI)
+   ├── AWS AI services (Bedrock, Comprehend, Knowledge Bases)
    ├── Production guardrails, evaluation pipeline, observability
    └── Published blog post + demo video
 
@@ -963,10 +963,11 @@ Weeks 8–30 (Udemy Business):
 ├── 🟠 Ed Donner — LLM Engineering (agents deep dive)
 ├── 🟠 Schwarzmüller — React + TypeScript
 ├── 🟠 GitHub Copilot comprehensive course
-└── 🟠 AI-102 prep (Alan Rodrigues / Scott Duffy)
+└── 🟠 AWS AI Practitioner (AIF-C01) prep
 
 Always available (free):
-├── 📘 Microsoft Learn — Semantic Kernel path + AI-102 path
+├── 📘 AWS Skill Builder — AI Practitioner path + Bedrock labs
+├── 📘 Microsoft Learn — Semantic Kernel path
 ├── 📘 DeepLearning.AI — agent short courses (free audit)
 └── 📘 Anthropic docs — "Building effective agents"
 ```
@@ -1001,4 +1002,4 @@ Always available (free):
 - Week 12: Get DVA-C02 → propose serverless refactoring
 - Week 20: Get CCDAK → improve team's Kafka error handling
 - Week 26: Get SA Pro → lead architecture review
-- Week 30: Get AI-102 → present capstone to engineering leadership
+- Week 30: Get AWS AI Practitioner → present capstone to engineering leadership
